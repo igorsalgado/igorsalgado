@@ -37,6 +37,14 @@ curated datasets through APIs and dashboards.
   <img src="https://img.shields.io/badge/dbt%20Core-FF694B?style=for-the-badge" alt="dbt Core" />
 </p>
 
+## Certifications
+
+<p align="center">
+  <a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/" target="_blank">
+    <img src="https://images.credly.com/size/340x340/images/70eb1e3f-d4de-4377-a062-b20fb29594ea/azure-data-fundamentals-600x600.png" width="150" alt="Microsoft Certified: Azure Data Fundamentals (DP-900)" />
+  </a>
+</p>
+
 ## Portfolio Direction
 
 I'm building practical projects with real Brazilian public datasets, production-like
