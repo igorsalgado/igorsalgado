@@ -43,6 +43,7 @@ curated datasets through APIs and dashboards.
   <a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/" target="_blank">
     <img src="https://images.credly.com/size/340x340/images/70eb1e3f-d4de-4377-a062-b20fb29594ea/azure-data-fundamentals-600x600.png" width="150" alt="Microsoft Certified: Azure Data Fundamentals (DP-900)" />
   </a>
+  <a href="https://www.databricks.com/learn/training/databricks-fundamentals" target="_blank"><img src="https://img.shields.io/badge/Databricks-Fundamentals%20Accreditation-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks Fundamentals Accreditation" /></a>
 </p>
 
 ## Portfolio Direction
